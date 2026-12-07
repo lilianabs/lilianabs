@@ -1,6 +1,19 @@
-### Hi there 👋
+### Hi, I'm Liliana 👋
 
-* 💻 I'm a Machine Learning engineer working on NLP problems.
-* 🌱 My interests are NLP and MLOps.
-* 🔭 I’m a [Women Techmakers Ambassador](https://developers.google.com/womentechmakers) and a former [KaggleX](https://www.kaggle.com/kagglex) mentor and mentee.
+Machine Learning Engineer focused on NLP and MLOps.
+
+- 💻 Currently working on fine-tuning LLMs
+- 🛠️ Tools: AWS, Databricks
+- 🌱 Learning: Experimentation
+
+#### Featured projects
+
+
+#### Community
+- [Women Techmakers Ambassador](https://developers.google.com/womentechmakers)
+- Former [KaggleX](https://www.kaggle.com/kagglex) mentor and mentee
+
+#### Get in touch
+[LinkedIn](link) · [Kaggle](link) · [Blog](link)
+
 
