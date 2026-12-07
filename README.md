@@ -1,6 +1,6 @@
 ### Hi, I'm Liliana 👋
 
-Machine Learning Engineer focused on NLP and MLOps.
+AI Engineer focused on NLP and LLMs.
 
 - 💻 Currently working on fine-tuning LLMs
 - 🛠️ Tools: AWS, Databricks
